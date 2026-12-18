@@ -15,7 +15,7 @@ export default function Navbar() {
   };
 
   return (
-    <nav className={styles.navbar}>
+    <nav className={styles.navbar} aria-label="Main">
       {/* Desktop menu always visible */}
       <div className={styles.desktopMenu}>
         <div className={styles.logoCircle}>
@@ -32,16 +32,16 @@ export default function Navbar() {
         </Link> */}
 
         <div className={styles.navLinks}>
-          <Link href="/" className={`${styles.navLink} ${pathname === '/' ? styles.active : ''}`}>
+          <Link href="/" className={`${styles.navLink} ${pathname === '/' ? styles.active : ''}`} aria-current={pathname === '/' ? 'page' : undefined}>
             Home
           </Link>
-          <Link href="/about" className={`${styles.navLink} ${pathname === '/about' ? styles.active : ''}`}>
+          <Link href="/about" className={`${styles.navLink} ${pathname === '/about' ? styles.active : ''}`} aria-current={pathname === '/about' ? 'page' : undefined}>
             About
           </Link>
-          <Link href="/events" className={`${styles.navLink} ${pathname === '/events' ? styles.active : ''}`}>
+          <Link href="/events" className={`${styles.navLink} ${pathname === '/events' ? styles.active : ''}`} aria-current={pathname === '/events' ? 'page' : undefined}>
             Events
           </Link>
-          <Link href="/join" className={`${styles.navLink} ${styles.followUsBtn} ${pathname === '/join' ? styles.active : ''}`}>
+          <Link href="/join" className={`${styles.navLink} ${styles.followUsBtn} ${pathname === '/join' ? styles.active : ''}`} aria-current={pathname === '/join' ? 'page' : undefined}>
             Follow Us
           </Link>
         </div>
@@ -51,27 +51,29 @@ export default function Navbar() {
       <button 
         className={`${styles.hamburger} ${isMobileMenuOpen ? styles.open : ''}`}
         onClick={toggleMobileMenu}
-        aria-label="Toggle mobile menu"
+        aria-label={isMobileMenuOpen ? 'Close menu' : 'Open menu'}
+        aria-expanded={isMobileMenuOpen}
+        aria-controls="mobile-menu"
         >
-        <div className={styles.hamburgerLine}></div>
-        <div className={styles.hamburgerLine}></div>
-        <div className={styles.hamburgerLine}></div>
+        <span className={styles.hamburgerLine} aria-hidden="true"></span>
+        <span className={styles.hamburgerLine} aria-hidden="true"></span>
+        <span className={styles.hamburgerLine} aria-hidden="true"></span>
       </button>
       
       {/* Mobile menu - conditionally visible */}
       {isMobileMenuOpen && (
-        <div className={`${styles.mobileMenu} ${isMobileMenuOpen ? styles.open : ''}`}>
+        <div id="mobile-menu" className={`${styles.mobileMenu} ${isMobileMenuOpen ? styles.open : ''}`}>
             <div className={styles.mobileNavLinks}>
-                <Link href="/" className={`${styles.mobileNavLink} ${pathname === '/' ? styles.active : ''}`} onClick={() => setIsMobileMenuOpen(false)}>
+                <Link href="/" className={`${styles.mobileNavLink} ${pathname === '/' ? styles.active : ''}`} aria-current={pathname === '/' ? 'page' : undefined} onClick={() => setIsMobileMenuOpen(false)}>
                 Home
                 </Link>
-                <Link href="/about" className={`${styles.mobileNavLink} ${pathname === '/about' ? styles.active : ''}`} onClick={() => setIsMobileMenuOpen(false)}>
+                <Link href="/about" className={`${styles.mobileNavLink} ${pathname === '/about' ? styles.active : ''}`} aria-current={pathname === '/about' ? 'page' : undefined} onClick={() => setIsMobileMenuOpen(false)}>
                 About
                 </Link>
-                <Link href="/events" className={`${styles.mobileNavLink} ${pathname === '/events' ? styles.active : ''}`} onClick={() => setIsMobileMenuOpen(false)}>
+                <Link href="/events" className={`${styles.mobileNavLink} ${pathname === '/events' ? styles.active : ''}`} aria-current={pathname === '/events' ? 'page' : undefined} onClick={() => setIsMobileMenuOpen(false)}>
                 Events
                 </Link>
-                <Link href="/join" className={`${styles.mobileNavLink} ${styles.mobileFollowUsBtn} ${pathname === '/join' ? styles.active : ''}`} onClick={() => setIsMobileMenuOpen(false)}>
+                <Link href="/join" className={`${styles.mobileNavLink} ${styles.mobileFollowUsBtn} ${pathname === '/join' ? styles.active : ''}`} aria-current={pathname === '/join' ? 'page' : undefined} onClick={() => setIsMobileMenuOpen(false)}>
                 Join Us
                 </Link>
             </div>

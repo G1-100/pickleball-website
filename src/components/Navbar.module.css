@@ -6,7 +6,7 @@
   right: 0;
   z-index: 1000;
   padding: 15px 20px;
-  background: rgba(30, 58, 138, 0.15);
+  background: rgba(30, 58, 138, 0.8);
   backdrop-filter: blur(15px);
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   transition: all 0.3s ease;
@@ -239,12 +239,23 @@
     display: none;
   }
   
+  .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
   .hamburger {
     display: flex;
+    min-width: 44px;
+    min-height: 44px;
+    justify-content: center;
+    align-items: center;
   }
   
   .desktopMenu {
     justify-content: space-between;
+    margin: 0;
   }
 }
 

@@ -175,7 +175,7 @@
 
 .eventDate {
   font-size: 0.9rem;
-  color: #4a90e2;
+  color: #2563a8;
   font-weight: 600;
   margin-bottom: 1rem;
   text-transform: uppercase;
@@ -193,7 +193,7 @@
   text-align: center;
   margin-top: 2rem;
   padding: 1rem;
-  color: #999;
+  color: #1a365d;
   font-style: italic;
 }
 
@@ -239,7 +239,7 @@
 
 .generalEventSchedule {
   font-size: 0.9rem;
-  color: #4a90e2;
+  color: #2563a8;
   font-weight: 600;
   margin-bottom: 1rem;
   text-transform: uppercase;
@@ -271,7 +271,7 @@
 .sectionSubtitle {
   text-align: center;
   font-size: 1rem;
-  color: #666;
+  color: #2d4a66;
   margin-bottom: 3rem;
   font-style: italic;
 }
@@ -350,7 +350,7 @@
 }
 
 .timeLabel {
-  color: #4a90e2;
+  color: #2563a8;
   font-weight: 500;
   font-size: 0.9rem;
 }

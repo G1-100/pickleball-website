@@ -13,7 +13,7 @@ export default function Page() {
                     {/* <div className={styles.timelineItem}>
                         <div className={styles.timelineDot}></div>
                         <div className={styles.eventCard}>
-                            <h3 className={styles.eventTitle}>First Open Play</h3>
+                            <h2 className={styles.eventTitle}>First Open Play</h2>
                             <p className={styles.eventDate}>August 25th, 2025 (8 PM - 10 PM)</p>
                             <p className={styles.eventDescription}>
                                 We will be at the PHED Gym at Room 201 to kick off our open plays for this semester! We&apos;d  love to see you there, and have space for those who want destroy the competition or just want to relax.
@@ -23,7 +23,7 @@ export default function Page() {
                     <div className={styles.timelineItem}>
                         <div className={styles.timelineDot}></div>
                         <div className={styles.eventCard}>
-                            <h3 className={styles.eventTitle}>Involvement Fair</h3>
+                            <h2 className={styles.eventTitle}>Involvement Fair</h2>
                             <p className={styles.eventDate}>August 26th, 2025 (11 AM - 2 PM)</p>
                             <p className={styles.eventDescription}>
                                 Come visit our table at Involvement Fair! Whether you&apos;re a familiar face or someone new, 
@@ -35,7 +35,7 @@ export default function Page() {
                     <div className={styles.timelineItem}>
                         <div className={styles.timelineDot}></div>
                         <div className={styles.eventCard}>
-                            <h3 className={styles.eventTitle}>Recfest</h3>
+                            <h2 className={styles.eventTitle}>Recfest</h2>
                             <p className={styles.eventDate}>Jan 15th, 2025 (5 PM - 7 PM)</p>
                             <p className={styles.eventDescription}>
                                 Join us for Recfest! In case you missed us at Involvement Fair, this is another chance 
@@ -47,7 +47,7 @@ export default function Page() {
                     <div className={styles.timelineItem}>
                         <div className={styles.timelineDot}></div>
                         <div className={styles.eventCard}>
-                            <h3 className={styles.eventTitle}>Spring Tryouts</h3>
+                            <h2 className={styles.eventTitle}>Spring Tryouts</h2>
                             <p className={styles.eventDate}>Jan 17st, 2025 (12 PM - 4 PM)</p>
                             <p className={styles.eventDescription}>
                                 It&apos;s the big day! Come to Powerplay at 19401 Main St, Carson, CA 90248 ($15 upfront fee) to tryout for our competitive team. This is your opportunity to showcase your skills, so make sure to bring your waterbottle, tennis shoes, and paddles. There are $10 demo paddles if needed.
@@ -57,7 +57,7 @@ export default function Page() {
                     {/* <div className={styles.timelineItem}>
                         <div className={styles.timelineDot}></div>
                         <div className={styles.eventCard}>
-                            <h3 className={styles.eventTitle}>Spring Semester Open Play Social</h3>
+                            <h2 className={styles.eventTitle}>Spring Semester Open Play Social</h2>
                             <p className={styles.eventDate}>???</p>
                             <p className={styles.eventDescription}>
                                 Get ready for our fall semester tournament. Bring your sunscreen, best paddle, and some competitive spirit, because things are about to get red-hot! More details coming soon.
@@ -180,7 +180,7 @@ export default function Page() {
                 
                 <div className={styles.generalNote}>
                     <span className={styles.noteIcon}>📍</span>
-                    <span><strong>Location Updates:</strong> Check <a style={{ color: "blue" }} href="https://groupme.com/join_group/96038579/dmWghOg2" target="_blank" rel="noopener noreferrer">GroupMe</a> for any last-minute changes to locations or times</span>
+                    <span><strong>Location Updates:</strong> Check <a style={{ color: "#1d4ed8", textDecoration: "underline" }} href="https://groupme.com/join_group/96038579/dmWghOg2" target="_blank" rel="noopener noreferrer">GroupMe</a> for any last-minute changes to locations or times</span>
                 </div>
             </div>
 

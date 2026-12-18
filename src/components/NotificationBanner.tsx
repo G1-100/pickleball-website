@@ -26,7 +26,7 @@ export default function NotificationBanner() {
   }
   
   return (
-    <div className={styles.banner}>
+    <aside className={styles.banner} aria-label="Announcement">
       <div className={styles.content}>
         <span className={styles.message}>
           🔗 Check out our Linktree for all club socials and updates!
@@ -44,9 +44,9 @@ export default function NotificationBanner() {
           className={styles.closeButton}
           aria-label="Close notification"
         >
-          ✕
+          <span aria-hidden="true">✕</span>
         </button>
       </div>
-    </div>
+    </aside>
   );
 }

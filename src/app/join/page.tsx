@@ -31,7 +31,7 @@ export default function Page() {
         <section className={styles.featuresSection}>
             <div className={styles.featureBox}>
                 <div className={styles.featureIcon}>📱</div>
-                <h3 className={styles.featureTitle}>Connect Online</h3>
+                <h2 className={styles.featureTitle}>Connect Online</h2>
                 <p className={styles.featureDescription}>
                     Join our vibrant digital community and stay connected with fellow players
                 </p>
@@ -40,7 +40,7 @@ export default function Page() {
             
             <div className={styles.featureBox}>
                 <div className={styles.featureIcon}>🎓</div>
-                <h3 className={styles.featureTitle}>Student Opportunities</h3>
+                <h2 className={styles.featureTitle}>Student Opportunities</h2>
                 <p className={styles.featureDescription}>
                     From beginner to competitive player, find your place in our club
                 </p>
@@ -49,7 +49,7 @@ export default function Page() {
             
             <div className={styles.featureBox}>
                 <div className={styles.featureIcon}>🤝</div>
-                <h3 className={styles.featureTitle}>Sponsor Partnerships</h3>
+                <h2 className={styles.featureTitle}>Sponsor Partnerships</h2>
                 <p className={styles.featureDescription}>
                     Partner with us and reach an engaged student athlete community
                 </p>
@@ -91,7 +91,7 @@ export default function Page() {
                             <li>Participate in our open plays and tournaments</li>
                             <li>Tryout for the competitive team and play at the national level</li>
                             <li>Introduce your friends to pickleball and help us grow the community</li>
-                            <li>Apply to join the E-Board <a href='https://forms.gle/GZLmCxfx4jjSBgqQ9' style={{ color: 'blue' }}>here</a></li>
+                            <li>Apply to join the E-Board <a href='https://forms.gle/GZLmCxfx4jjSBgqQ9' style={{ color: '#1d4ed8', textDecoration: 'underline' }}>here</a></li>
                         </ul>
                     </div>
                 </div>

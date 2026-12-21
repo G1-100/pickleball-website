@@ -58,6 +58,14 @@ export default function Page() {
     return (
     <>
     <div className={styles.heroSection}>
+        <Image
+            src="/images/hero-image.jpg"
+            alt=""
+            fill
+            priority
+            sizes="max(100vw, 150vh)" // 3:2 photo cropped to cover a full-height hero
+            className={styles.heroImage}
+        />
         <div className={styles.content}>
             <h1 className={styles.title}>Trojan Pickleball Club</h1>
             <p className={styles.description}>Battle hard. Bond harder. Belong here.</p>

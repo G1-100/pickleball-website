@@ -8,11 +8,17 @@
     position: relative;
     text-align: center;
     padding: 80px 20px;
-    background-image: url("/images/collage.png");
+    background-image: url("/images/collage.webp");
     background-size: contain;
     color: white;
     margin-bottom: 60px;
     transition: all 0.3s ease;
+}
+
+@media (max-width: 768px) {
+    .heroSection {
+        background-image: url("/images/collage-small.webp");
+    }
 }
 
 .heroSection::before {

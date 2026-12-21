@@ -167,7 +167,7 @@ export default function Page() {
                     <div className={styles.eboardMember}>
                         <div className={styles.memberImageContainer}>
                             <Image 
-                                src="/images/people/jonathan park.png" 
+                                src="/images/people/jonathan park.jpg" 
                                 alt="Jonathan Park" 
                                 width={120} 
                                 height={120}
@@ -206,7 +206,7 @@ export default function Page() {
                     <div className={styles.eboardMember}>
                         <div className={styles.memberImageContainer}>
                             <Image 
-                                src="/images/people/ty valencia.png" 
+                                src="/images/people/ty valencia.jpg" 
                                 alt="Ty Valencia" 
                                 width={120} 
                                 height={120}
@@ -232,7 +232,7 @@ export default function Page() {
                     <div className={styles.eboardMember}>
                         <div className={styles.memberImageContainer}>
                             <Image 
-                                src="/images/people/anthony yi.png" 
+                                src="/images/people/anthony yi.jpg" 
                                 alt="Anthony Yi" 
                                 width={120} 
                                 height={120}
@@ -292,7 +292,7 @@ export default function Page() {
                 
                 {/* <div className={styles.competitiveImageContainer}>
                     <Image 
-                        src="/images/competitive team.png" 
+                        src="/images/competitive team.jpg" 
                         alt="Competitive Team" 
                         width={600} 
                         height={400}
